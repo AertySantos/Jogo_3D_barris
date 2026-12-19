@@ -1,0 +1,6 @@
+<jogo>
+  <arena  altura="700" largura="500"/>
+  <jogador raioCabeca="9" velocidade="4" sensibilidade="0.8"/>
+  <inimigo raioCabeca="9" tirosPorSegundo="1" velocidadeTiro="10" velocidade="3"/>
+  <barril altura="50" largura="70" numeroTiros="2" nParaGanhar="5" velocidade="1"/>
+</jogo>
