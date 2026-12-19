@@ -1,6 +1,5 @@
 # TRABALHO 3D - Computação Gráfica
 
-**Autor:** Aerty Pinto dos Santos
 
 <p align="center">
   <img src="img/modo_diurno.png" alt="Modo diurno" width="32%">
